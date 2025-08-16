@@ -1,0 +1,7 @@
+com\colegio\alumnos\entity\Alumno.class
+com\colegio\alumnos\AlumnosServiceApplication.class
+com\colegio\alumnos\dto\AlumnoResponse.class
+com\colegio\alumnos\controller\AlumnosController.class
+com\colegio\alumnos\dto\AlumnoRequest.class
+com\colegio\alumnos\repository\AlumnoRepository.class
+com\colegio\alumnos\service\AlumnoService.class

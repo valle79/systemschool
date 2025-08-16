@@ -1,0 +1,7 @@
+com\colegio\asistencia\entity\Asistencia.class
+com\colegio\asistencia\repository\AsistenciaRepository.class
+com\colegio\asistencia\AsistenciaServiceApplication.class
+com\colegio\asistencia\dto\AsistenciaResponse.class
+com\colegio\asistencia\dto\AsistenciaRequest.class
+com\colegio\asistencia\controller\AsistenciaController.class
+com\colegio\asistencia\service\AsistenciaService.class

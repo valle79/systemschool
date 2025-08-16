@@ -1,0 +1,7 @@
+com\colegio\documentos\dto\DocumentoRequest.class
+com\colegio\documentos\service\DocumentoService.class
+com\colegio\documentos\entity\Documento.class
+com\colegio\documentos\DocumentosServiceApplication.class
+com\colegio\documentos\repository\DocumentoRepository.class
+com\colegio\documentos\dto\DocumentoResponse.class
+com\colegio\documentos\controller\DocumentosController.class

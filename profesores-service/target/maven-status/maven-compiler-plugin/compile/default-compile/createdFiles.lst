@@ -1,0 +1,7 @@
+com\colegio\profesores\dto\ProfesorRequest.class
+com\colegio\profesores\repository\ProfesorRepository.class
+com\colegio\profesores\dto\ProfesorResponse.class
+com\colegio\profesores\service\ProfesorService.class
+com\colegio\profesores\ProfesoresServiceApplication.class
+com\colegio\profesores\controller\ProfesoresController.class
+com\colegio\profesores\entity\Profesor.class

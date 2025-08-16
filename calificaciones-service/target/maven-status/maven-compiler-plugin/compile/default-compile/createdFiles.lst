@@ -1,0 +1,7 @@
+com\colegio\calificaciones\service\CalificacionService.class
+com\colegio\calificaciones\CalificacionesServiceApplication.class
+com\colegio\calificaciones\dto\CalificacionResponse.class
+com\colegio\calificaciones\controller\CalificacionesController.class
+com\colegio\calificaciones\repository\CalificacionRepository.class
+com\colegio\calificaciones\entity\Calificacion.class
+com\colegio\calificaciones\dto\CalificacionRequest.class

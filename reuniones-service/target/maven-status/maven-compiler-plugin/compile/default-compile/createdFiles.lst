@@ -1,0 +1,7 @@
+com\colegio\reuniones\repository\ReunionRepository.class
+com\colegio\reuniones\service\ReunionService.class
+com\colegio\reuniones\controller\ReunionesController.class
+com\colegio\reuniones\dto\ReunionRequest.class
+com\colegio\reuniones\dto\ReunionResponse.class
+com\colegio\reuniones\ReunionesServiceApplication.class
+com\colegio\reuniones\entity\Reunion.class

@@ -1,0 +1,99 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: gateway
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: false
+      routes:
+        # Auth Service
+        - id: auth-service
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/auth/**
+          filters:
+            - StripPrefix=1
+
+        # Colegio Service
+        - id: colegio-service
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/colegio/**
+          filters:
+            - StripPrefix=1
+
+        # Profesores Service
+        - id: profesores-service
+          uri: http://localhost:8083
+          predicates:
+            - Path=/api/profesores/**
+          filters:
+            - StripPrefix=1
+
+        # Aulas Service
+        - id: aulas-service
+          uri: http://localhost:8084
+          predicates:
+            - Path=/api/aulas/**
+          filters:
+            - StripPrefix=1
+
+        # Alumnos Service
+        - id: alumnos-service
+          uri: http://localhost:8085
+          predicates:
+            - Path=/api/alumnos/**
+          filters:
+            - StripPrefix=1
+
+        # Asistencia Service
+        - id: asistencia-service
+          uri: http://localhost:8086
+          predicates:
+            - Path=/api/asistencia/**
+          filters:
+            - StripPrefix=1
+
+        # Calificaciones Service
+        - id: calificaciones-service
+          uri: http://localhost:8087
+          predicates:
+            - Path=/api/calificaciones/**
+          filters:
+            - StripPrefix=1
+
+        # Reuniones Service
+        - id: reuniones-service
+          uri: http://localhost:8088
+          predicates:
+            - Path=/api/reuniones/**
+          filters:
+            - StripPrefix=1
+
+        # Documentos Service
+        - id: documentos-service
+          uri: http://localhost:8089
+          predicates:
+            - Path=/api/documentos/**
+          filters:
+            - StripPrefix=1
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway
+  endpoint:
+    health:
+      show-details: always
+    gateway:
+      enabled: true
+
+logging:
+  level:
+    org.springframework.cloud.gateway: DEBUG
+    reactor.netty: DEBUG 

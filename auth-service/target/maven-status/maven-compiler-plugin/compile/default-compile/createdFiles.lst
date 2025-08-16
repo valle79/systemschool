@@ -1,0 +1,13 @@
+com\colegio\auth\dto\UsuarioResponse.class
+com\colegio\auth\service\UsuarioService.class
+com\colegio\auth\repository\UsuarioRepository.class
+com\colegio\auth\dto\LoginRequest.class
+com\colegio\auth\entity\Usuario.class
+com\colegio\auth\config\SecurityConfig.class
+com\colegio\auth\controller\AuthController.class
+com\colegio\auth\dto\UsuarioRequest.class
+com\colegio\auth\AuthServiceApplication.class
+com\colegio\auth\dto\LoginResponse.class
+com\colegio\auth\util\JwtUtil.class
+com\colegio\auth\config\OpenApiConfig.class
+com\colegio\auth\service\AuthService.class

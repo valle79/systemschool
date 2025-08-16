@@ -1,0 +1,7 @@
+com\colegio\aulas\dto\AulaRequest.class
+com\colegio\aulas\AulasServiceApplication.class
+com\colegio\aulas\controller\AulasController.class
+com\colegio\aulas\entity\Aula.class
+com\colegio\aulas\repository\AulaRepository.class
+com\colegio\aulas\service\AulaService.class
+com\colegio\aulas\dto\AulaResponse.class
