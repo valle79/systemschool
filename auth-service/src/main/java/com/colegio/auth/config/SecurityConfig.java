@@ -17,19 +17,9 @@ public class SecurityConfig {
         http
             .csrf(ServerHttpSecurity.CsrfSpec::disable)
             .authorizeExchange(exchanges -> exchanges
-                .pathMatchers(
-                    "/auth/login", 
-                    "/auth/healthz", 
-                    "/auth", 
-                    "/h2-console/**", 
-                    "/swagger-ui/**", 
-                    "/swagger-ui.html",
-                    "/v3/api-docs/**",
-                    "/api-docs/**", 
-                    "/actuator/**",
-                    "/webjars/**",
-                    "/swagger-resources/**"
-                ).permitAll()
+            .pathMatchers("/auth/login", "/auth/healthz", "/auth", "/h2-console/**", 
+            "/swagger-ui/**", "/api-docs/**", "/actuator/**").permitAll()
+
                 .anyExchange().authenticated()
             );
         
